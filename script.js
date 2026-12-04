@@ -17,13 +17,15 @@ const navLinks = document.querySelector(".nav-links");
 if (menuToggle && navLinks) {
 
     menuToggle.addEventListener("click", function() {
-        navLinks.classList.toggle("show");
+        const isOpen = navLinks.classList.toggle("show");
+        menuToggle.setAttribute("aria-expanded", String(isOpen));
     });
 
     document.querySelectorAll(".nav-links a").forEach(function(link) {
 
         link.addEventListener("click", function() {
             navLinks.classList.remove("show");
+            if (menuToggle) menuToggle.setAttribute("aria-expanded", "false");
         });
 
     });
@@ -60,7 +62,8 @@ if (navLinks && !document.getElementById("musicMenu")) {
 
         if (!musicWindow) {
 
-            alert("Please allow pop-ups to use the music player.");
+            // If pop-ups are blocked, open the music page in this tab.
+            window.location.href = musicLink.href;
 
         } else {
 
@@ -72,6 +75,7 @@ if (navLinks && !document.getElementById("musicMenu")) {
 
         if (navLinks) {
             navLinks.classList.remove("show");
+            if (menuToggle) menuToggle.setAttribute("aria-expanded", "false");
         }
 
     });
@@ -172,13 +176,13 @@ if (contactForm) {
         if (message) {
 
             message.textContent =
-                "Thank you, " + name + "! Your message has been received.";
+                "Thank you, " + name + "! This is a demonstration only. Your message was not sent. Please use the email shown to get in touch.";
 
             message.style.color = "#4b91c9";
 
         }
 
-        contactForm.reset();
+        // Keep the entered text so the visitor can copy it if needed.
 
     });
 

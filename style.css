@@ -433,7 +433,7 @@ header {
     width: 100%;
     height: 100%;
 
-    object-fit: cover;
+    object-fit: contain;
     object-position: center;
 
     border: 3px solid white;
@@ -1187,4 +1187,9 @@ footer {
         font-size: 31px;
     }
 
+}
+/* Contact demonstration status */
+#formMessage {
+    margin-top: 12px;
+    font-size: 13px;
 }

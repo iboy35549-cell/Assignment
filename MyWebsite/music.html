@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Naufal's Music Player</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 25px;
+            font-family: Arial, sans-serif;
+            background: #edf5fc;
+            color: #25476a;
+            text-align: center;
+        }
+
+        .music-box {
+            background: white;
+            padding: 22px;
+            border-radius: 15px;
+            border: 1px solid #dce8f3;
+            box-shadow: 0 5px 20px rgba(58,102,143,.10);
+        }
+
+        h3 {
+            margin-bottom: 5px;
+        }
+
+        p {
+            color: #8da0b1;
+            font-size: 13px;
+        }
+
+        audio {
+            width: 100%;
+            margin-top: 15px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="music-box">
+
+        <h3>♫ Now Playing</h3>
+
+        <p>Beside You - Keshi</p>
+
+        <audio controls autoplay loop preload="auto">
+
+            <!-- beside you.mp3 -->
+
+            <source src="beside you.mp3" type="audio/mpeg">
+
+            Your browser does not support audio playback.
+
+        </audio>
+
+        <p>Enjoy the music while exploring the website.</p>
+
+    </div>
+
+</body>
+
+</html>

@@ -8,6 +8,91 @@ document.querySelectorAll(".year").forEach(function(element) {
 
 
 // ========================================
+// AUTOMATIC DATE AND TIME
+// ========================================
+
+function createDateTime() {
+
+    const footer = document.querySelector("footer");
+
+    // Avoid creating duplicate date and time sections
+
+    if (!footer || document.querySelector(".datetime-section")) {
+        return;
+    }
+
+    const dateTimeSection = document.createElement("section");
+
+    dateTimeSection.className = "datetime-section";
+
+    dateTimeSection.innerHTML = `
+        <p class="datetime-label">CURRENT DATE & TIME</p>
+        <h3 id="currentDate"></h3>
+        <h2 id="currentTime"></h2>
+    `;
+
+    footer.before(dateTimeSection);
+
+
+    function updateDateTime() {
+
+        const now = new Date();
+
+        const date = now.toLocaleDateString("en-US", {
+            weekday: "long",
+            year: "numeric",
+            month: "long",
+            day: "numeric"
+        });
+
+        const time = now.toLocaleTimeString("en-US", {
+            hour: "2-digit",
+            minute: "2-digit",
+            second: "2-digit",
+            hour12: true
+        });
+
+        document.getElementById("currentDate").textContent = date;
+
+        document.getElementById("currentTime").textContent = time;
+
+    }
+
+    updateDateTime();
+
+    setInterval(updateDateTime, 1000);
+
+}
+
+
+// ========================================
+// AUTOMATIC COPYRIGHT BY MOHAMMAD ILHAM
+// ========================================
+
+function updateCopyright() {
+
+    document.querySelectorAll("footer p").forEach(function(element) {
+
+        element.textContent =
+            "Copyright © " +
+            new Date().getFullYear() +
+            " by Mohammad Ilham. All Rights Reserved.";
+
+    });
+
+}
+
+
+// ========================================
+// RUN DATE, TIME AND COPYRIGHT
+// ========================================
+
+createDateTime();
+
+updateCopyright();
+
+
+// ========================================
 // MOBILE NAVIGATION
 // ========================================
 
@@ -17,15 +102,21 @@ const navLinks = document.querySelector(".nav-links");
 if (menuToggle && navLinks) {
 
     menuToggle.addEventListener("click", function() {
+
         const isOpen = navLinks.classList.toggle("show");
+
         menuToggle.setAttribute("aria-expanded", String(isOpen));
+
     });
 
     document.querySelectorAll(".nav-links a").forEach(function(link) {
 
         link.addEventListener("click", function() {
+
             navLinks.classList.remove("show");
-            if (menuToggle) menuToggle.setAttribute("aria-expanded", "false");
+
+            menuToggle.setAttribute("aria-expanded", "false");
+
         });
 
     });
@@ -46,13 +137,14 @@ if (navLinks && !document.getElementById("musicMenu")) {
     const musicLink = document.createElement("a");
 
     musicLink.href = "music.html";
+
     musicLink.textContent = "♫ Music";
 
     musicLink.addEventListener("click", function(event) {
 
         event.preventDefault();
 
-        // Open one separate music player window
+        // Open separate music player window
 
         const musicWindow = window.open(
             "music.html",
@@ -62,7 +154,6 @@ if (navLinks && !document.getElementById("musicMenu")) {
 
         if (!musicWindow) {
 
-            // If pop-ups are blocked, open the music page in this tab.
             window.location.href = musicLink.href;
 
         } else {
@@ -73,14 +164,16 @@ if (navLinks && !document.getElementById("musicMenu")) {
 
         // Close mobile navigation
 
-        if (navLinks) {
-            navLinks.classList.remove("show");
-            if (menuToggle) menuToggle.setAttribute("aria-expanded", "false");
+        navLinks.classList.remove("show");
+
+        if (menuToggle) {
+            menuToggle.setAttribute("aria-expanded", "false");
         }
 
     });
 
     musicItem.appendChild(musicLink);
+
     navLinks.appendChild(musicItem);
 
 }
@@ -148,8 +241,10 @@ document.querySelectorAll("audio").forEach(function(player) {
     player.addEventListener("error", function() {
 
         if (musicStatus) {
+
             musicStatus.textContent =
                 "Unable to load music. Check the MP3 file.";
+
         }
 
     });
@@ -176,13 +271,12 @@ if (contactForm) {
         if (message) {
 
             message.textContent =
-                "Thank you, " + name + "! This is a demonstration only. Your message was not sent. Please use the email shown to get in touch.";
+                "Thank you, " + name +
+                "! This is a demonstration only. Your message was not sent. Please use the email shown to get in touch.";
 
             message.style.color = "#4b91c9";
 
         }
-
-        // Keep the entered text so the visitor can copy it if needed.
 
     });
 

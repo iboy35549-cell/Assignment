@@ -3,11 +3,7 @@
    PERSONAL WEBSITE - COMPLETE CSS
 ========================================= */
 
-
-/* =========================================
-   1. GOOGLE FONT & COLOURS
-========================================= */
-
+/* 1. GOOGLE FONT & COLOURS */
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
 
 :root {
@@ -22,11 +18,7 @@
     --shadow: 0 8px 25px rgba(58,102,143,.10);
 }
 
-
-/* =========================================
-   2. GENERAL SETTINGS
-========================================= */
-
+/* 2. GENERAL SETTINGS */
 * {
     margin: 0;
     padding: 0;
@@ -53,11 +45,7 @@ a {
     transition: .3s ease;
 }
 
-
-/* =========================================
-   3. NAVIGATION
-========================================= */
-
+/* 3. NAVIGATION */
 header {
     width: 100%;
     background: rgba(255,255,255,.97);
@@ -71,7 +59,6 @@ header {
     max-width: 1200px;
     margin: auto;
     padding: 18px 30px;
-
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -113,17 +100,12 @@ header {
     cursor: pointer;
 }
 
-
-/* =========================================
-   4. HOME HERO SECTION
-========================================= */
-
+/* 4. HOME HERO SECTION */
 .hero {
     max-width: 1200px;
     min-height: 570px;
     margin: auto;
     padding: 70px 30px;
-
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -174,32 +156,23 @@ header {
     height: 400px;
     object-fit: cover;
     object-position: center;
-
     border: 10px solid white;
     border-radius: 45% 45% 20px 20px;
-
     box-shadow: var(--shadow);
 }
 
-
-/* =========================================
-   5. BUTTON
-========================================= */
-
+/* 5. BUTTON */
 .btn {
     display: inline-block;
     background: var(--blue);
     color: white;
-
     padding: 12px 25px;
     border-radius: 30px;
     border: none;
-
     font-family: inherit;
     font-size: 14px;
     text-decoration: none;
     cursor: pointer;
-
     transition: .3s ease;
 }
 
@@ -208,11 +181,7 @@ header {
     transform: translateY(-3px);
 }
 
-
-/* =========================================
-   6. GENERAL SECTIONS
-========================================= */
-
+/* 6. GENERAL SECTIONS */
 .section {
     width: 100%;
     padding: 70px 30px;
@@ -233,15 +202,10 @@ header {
     color: var(--text);
 }
 
-
-/* =========================================
-   7. HOME INFORMATION CARDS
-========================================= */
-
+/* 7. HOME INFORMATION CARDS */
 .card-container {
     max-width: 1100px;
     margin: 40px auto 0;
-
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 25px;
@@ -250,11 +214,9 @@ header {
 .card {
     background: white;
     padding: 30px;
-
     border: 1px solid var(--border);
     border-radius: 18px;
     box-shadow: var(--shadow);
-
     text-align: left;
     transition: .3s ease;
 }
@@ -275,7 +237,6 @@ header {
 .card a {
     display: inline-block;
     margin-top: 15px;
-
     color: var(--blue);
     text-decoration: none;
     font-weight: 600;
@@ -285,11 +246,7 @@ header {
     color: var(--navy);
 }
 
-
-/* =========================================
-   8. BACKGROUND / INNER PAGES
-========================================= */
-
+/* 8. BACKGROUND / INNER PAGES */
 .page-container {
     width: 100%;
     max-width: 1100px;
@@ -310,11 +267,9 @@ header {
     display: flex;
     align-items: center;
     gap: 30px;
-
     background: white;
     padding: 30px;
     margin-bottom: 25px;
-
     border: 1px solid var(--border);
     border-radius: 18px;
     box-shadow: var(--shadow);
@@ -336,11 +291,7 @@ header {
     margin-bottom: 12px;
 }
 
-
-/* =========================================
-   9. ACHIEVEMENT PAGE
-========================================= */
-
+/* 9. ACHIEVEMENT PAGE */
 .achievement-page {
     width: 100%;
     max-width: 1200px;
@@ -389,25 +340,20 @@ header {
     width: 100%;
     max-width: 1000px;
     margin: 0 auto;
-
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 30px;
-
     align-items: stretch;
 }
 
 .achievement-gallery-card {
     width: 100%;
     min-width: 0;
-
     background: white;
     border: 1px solid var(--border);
     border-radius: 18px;
-
     overflow: hidden;
     box-shadow: var(--shadow);
-
     text-align: center;
     transition: .3s ease;
 }
@@ -421,10 +367,8 @@ header {
     width: 100%;
     height: 280px;
     padding: 10px;
-
     background: var(--light-blue);
     border: 2px solid var(--border);
-
     overflow: hidden;
 }
 
@@ -432,10 +376,8 @@ header {
     display: block;
     width: 100%;
     height: 100%;
-
-    object-fit: contain;
+    object-fit: cover;
     object-position: center;
-
     border: 3px solid white;
     border-radius: 10px;
 }
@@ -443,7 +385,6 @@ header {
 .achievement-caption {
     min-height: 135px;
     padding: 22px 15px;
-
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -470,11 +411,7 @@ header {
     line-height: 1.6;
 }
 
-
-/* =========================================
-   10. GALLERY PAGE
-========================================= */
-
+/* 10. GALLERY PAGE */
 .new-gallery {
     width: 100%;
     max-width: 1150px;
@@ -506,9 +443,6 @@ header {
     margin: auto;
 }
 
-
-/* PHOTO COLLECTION */
-
 .photo-section {
     margin-bottom: 85px;
 }
@@ -532,26 +466,18 @@ header {
     padding-bottom: 7px;
 }
 
-
-/* PHOTO GRID */
-
 .photo-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 30px;
 }
 
-
-/* PHOTO CARD */
-
 .photo-card {
     background: white;
     border: 1px solid var(--border);
     border-radius: 18px;
-
     overflow: hidden;
     box-shadow: var(--shadow);
-
     transition: .3s ease;
 }
 
@@ -560,16 +486,11 @@ header {
     box-shadow: 0 14px 30px rgba(58,102,143,.15);
 }
 
-
-/* PHOTO IMAGE */
-
 .photo-image {
     width: 100%;
     height: 330px;
-
     position: relative;
     overflow: hidden;
-
     background: var(--light-blue);
 }
 
@@ -577,10 +498,8 @@ header {
     display: block;
     width: 100%;
     height: 100%;
-
     object-fit: cover;
     object-position: center;
-
     transition: transform .5s ease;
 }
 
@@ -588,27 +507,18 @@ header {
     transform: scale(1.04);
 }
 
-
-/* PHOTO NUMBER */
-
 .photo-number {
     position: absolute;
     top: 15px;
     left: 15px;
-
     background: rgba(255,255,255,.92);
     color: var(--navy);
-
     padding: 7px 12px;
     border-radius: 20px;
-
     font-size: 11px;
     font-weight: 600;
     letter-spacing: 1px;
 }
-
-
-/* PHOTO CAPTION */
 
 .photo-info {
     padding: 20px 22px 23px;
@@ -625,62 +535,38 @@ header {
     font-size: 13px;
 }
 
-
-/* =========================================
-   11. GALLERY VIDEO - TALLER FRAME
-========================================= */
-
-/* Video card positioning */
-
+/* 11. GALLERY VIDEO */
 .photo-grid > .photo-card:nth-child(5) {
     grid-column: 1 / -1;
     width: calc(50% - 15px);
     justify-self: center;
 }
 
-/* Taller video border */
-
 .gallery-video-image {
     width: 100%;
     height: 430px;
-
     padding: 8px;
-
     position: relative;
     overflow: hidden;
-
     background: #edf5fc;
-
     border: 3px solid #cbdff0;
     border-radius: 14px;
 }
 
-/* Video itself */
-
 .gallery-video-image video {
     display: block;
-
     width: 100%;
     height: 100%;
-
     object-fit: contain;
-
     background: #000000;
-
     border-radius: 8px;
 }
-
-/* Keep number visible */
 
 .gallery-video-image .photo-number {
     z-index: 2;
 }
 
-
-/* =========================================
-   12. HOME MUSIC SECTION
-========================================= */
-
+/* 12. HOME MUSIC SECTION */
 .music-section {
     padding: 70px 30px;
     text-align: center;
@@ -691,13 +577,10 @@ header {
     width: 100%;
     max-width: 650px;
     margin: 35px auto 0;
-
     padding: 25px;
-
     background: white;
     border: 1px solid var(--border);
     border-radius: 20px;
-
     box-shadow: var(--shadow);
     text-align: left;
 }
@@ -713,14 +596,11 @@ header {
     width: 50px;
     height: 50px;
     min-width: 50px;
-
     display: grid;
     place-items: center;
-
     border-radius: 15px;
     background: var(--light-blue);
     color: var(--navy);
-
     font-size: 30px;
 }
 
@@ -734,18 +614,12 @@ header {
     color: var(--muted);
 }
 
-
-/* =========================================
-   13. HOME MP4 MUSIC VIDEO
-========================================= */
-
+/* 13. HOME MP4 MUSIC VIDEO */
 .favourite-video {
     width: 100%;
     margin-top: 20px;
-
     overflow: hidden;
     border-radius: 14px;
-
     background: #edf5fc;
     border: 2px solid var(--border);
 }
@@ -754,10 +628,8 @@ header {
     display: block;
     width: 100%;
     max-height: 380px;
-
     object-fit: contain;
     background: #000000;
-
     border-radius: 12px;
 }
 
@@ -767,11 +639,7 @@ header {
     color: var(--muted);
 }
 
-
-/* =========================================
-   14. OTHER VIDEO SECTION
-========================================= */
-
+/* 14. OTHER VIDEO SECTION */
 .video-section {
     margin-top: 75px;
 }
@@ -790,10 +658,8 @@ header {
 .video-card {
     background: white;
     padding: 15px;
-
     border: 1px solid var(--border);
     border-radius: 18px;
-
     box-shadow: var(--shadow);
 }
 
@@ -801,7 +667,6 @@ header {
     position: relative;
     width: 100%;
     aspect-ratio: 16 / 9;
-
     overflow: hidden;
     border-radius: 12px;
     background: var(--light-blue);
@@ -810,7 +675,6 @@ header {
 .video-frame iframe {
     position: absolute;
     inset: 0;
-
     width: 100%;
     height: 100%;
     border: none;
@@ -826,11 +690,7 @@ header {
     font-size: 14px;
 }
 
-
-/* =========================================
-   15. CONTACT PAGE
-========================================= */
-
+/* 15. CONTACT PAGE */
 .contact-container {
     display: grid;
     grid-template-columns: 1fr 1.3fr;
@@ -841,10 +701,8 @@ header {
 .contact-form {
     background: white;
     padding: 35px;
-
     border: 1px solid var(--border);
     border-radius: 18px;
-
     box-shadow: var(--shadow);
 }
 
@@ -873,12 +731,9 @@ header {
 .contact-form textarea {
     width: 100%;
     padding: 13px;
-
     border: 1px solid #d4e3f0;
     border-radius: 10px;
-
     margin-bottom: 18px;
-
     font-family: inherit;
     font-size: 14px;
     color: var(--text);
@@ -899,29 +754,56 @@ header {
     align-self: flex-start;
 }
 
+/* 16. DATE & TIME SECTION */
+.datetime-section {
+    width: 100%;
+    padding: 35px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #dcecf9, #edf5fc);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
 
-/* =========================================
-   16. FOOTER
-========================================= */
+.datetime-label {
+    color: var(--blue);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 8px;
+}
 
+#currentDate {
+    color: var(--navy);
+    font-size: 19px;
+    font-weight: 500;
+    margin: 5px 0 3px;
+}
+
+#currentTime {
+    color: var(--navy);
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+/* 17. FOOTER */
 footer {
     width: 100%;
     text-align: center;
-
     background: var(--navy);
     color: white;
-
-    padding: 22px;
-    font-size: 13px;
+    padding: 22px 15px;
+    font-size: 12px;
 }
 
+footer p {
+    margin: 0;
+    letter-spacing: .5px;
+}
 
-/* =========================================
-   17. TABLET RESPONSIVE
-========================================= */
-
+/* 18. TABLET RESPONSIVE */
 @media (max-width: 900px) {
-
     .hero {
         gap: 25px;
     }
@@ -938,18 +820,10 @@ footer {
     .contact-container {
         grid-template-columns: 1fr 1fr;
     }
-
 }
 
-
-/* =========================================
-   18. MOBILE RESPONSIVE
-========================================= */
-
+/* 19. MOBILE RESPONSIVE */
 @media (max-width: 768px) {
-
-    /* NAVIGATION */
-
     .navbar {
         padding: 15px 20px;
     }
@@ -960,21 +834,15 @@ footer {
 
     .nav-links {
         display: none;
-
         position: absolute;
         top: 65px;
         left: 0;
-
         width: 100%;
-
         background: white;
-
         flex-direction: column;
         text-align: center;
-
         padding: 25px;
         gap: 20px;
-
         box-shadow: var(--shadow);
     }
 
@@ -982,13 +850,9 @@ footer {
         display: flex;
     }
 
-
-    /* HOME */
-
     .hero {
         min-height: auto;
         padding: 50px 20px;
-
         flex-direction: column-reverse;
         text-align: center;
     }
@@ -1011,16 +875,10 @@ footer {
         height: 300px;
     }
 
-
-    /* HOME CARDS */
-
     .card-container {
         grid-template-columns: 1fr;
         max-width: 480px;
     }
-
-
-    /* BACKGROUND */
 
     .content-card {
         flex-direction: column;
@@ -1031,9 +889,6 @@ footer {
         width: 100%;
         height: 250px;
     }
-
-
-    /* ACHIEVEMENTS */
 
     .achievement-page {
         padding: 35px 18px 60px;
@@ -1056,9 +911,6 @@ footer {
     .achievement-image {
         height: 280px;
     }
-
-
-    /* GALLERY */
 
     .new-gallery {
         padding: 35px 18px 60px;
@@ -1087,9 +939,6 @@ footer {
         height: 300px;
     }
 
-
-    /* GALLERY VIDEO - MOBILE */
-
     .photo-grid > .photo-card:nth-child(5) {
         grid-column: auto;
         width: 100%;
@@ -1100,9 +949,6 @@ footer {
         padding: 7px;
     }
 
-
-    /* HOME MUSIC VIDEO */
-
     .music-card {
         padding: 20px;
     }
@@ -1111,15 +957,9 @@ footer {
         max-height: 300px;
     }
 
-
-    /* OTHER VIDEO */
-
     .video-grid {
         grid-template-columns: 1fr;
     }
-
-
-    /* CONTACT */
 
     .contact-container {
         grid-template-columns: 1fr;
@@ -1129,9 +969,6 @@ footer {
     .contact-form {
         padding: 25px;
     }
-
-
-    /* GENERAL */
 
     .section {
         padding: 50px 20px;
@@ -1145,15 +982,27 @@ footer {
         padding: 40px 20px 60px;
     }
 
+    /* DATE & TIME MOBILE */
+    .datetime-section {
+        padding: 28px 15px;
+    }
+
+    #currentDate {
+        font-size: 15px;
+    }
+
+    #currentTime {
+        font-size: 27px;
+    }
+
+    footer {
+        padding: 20px 12px;
+        font-size: 11px;
+    }
 }
 
-
-/* =========================================
-   19. SMALL MOBILE
-========================================= */
-
+/* 20. SMALL MOBILE */
 @media (max-width: 400px) {
-
     .logo {
         font-size: 21px;
     }
@@ -1187,9 +1036,11 @@ footer {
         font-size: 31px;
     }
 
-}
-/* Contact demonstration status */
-#formMessage {
-    margin-top: 12px;
-    font-size: 13px;
+    #currentDate {
+        font-size: 13px;
+    }
+
+    #currentTime {
+        font-size: 24px;
+    }
 }
